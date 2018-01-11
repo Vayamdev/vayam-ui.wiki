@@ -37,11 +37,9 @@
 		- say "npm install grunt-contrib-watch --save-dev"
 		- say "npm install grunt-contrib-copy --save-dev"
 
- +++ Referances
-- https://shermandigital.com/blog/bootstrap-project-with-bower-and-grunt/
-- for news tickler - http://www.iamrohit.in/jquery-bootstrap-based-responsive-news-ticker-plugin/
-- For pagination - http://ngmodules.org/modules/angular-SimplePagination
-- Gallery - https://blueimp.github.io/Gallery/
-- Image place holder - http://placehold.it/200x560
-
-* 
+- Referances
+	- https://shermandigital.com/blog/bootstrap-project-with-bower-and-grunt/
+	- for news tickler - http://www.iamrohit.in/jquery-bootstrap-based-responsive-news-ticker-plugin/
+	- For pagination - http://ngmodules.org/modules/angular-SimplePagination
+	- Gallery - https://blueimp.github.io/Gallery/
+	- Image place holder - http://placehold.it/200x560
